@@ -7,7 +7,7 @@ ThisBuild / crossScalaVersions := {
     "3.9.0"
   )
   val javaVersion = sys.props("java.specification.version").toDouble
-  if (javaVersion >= 17) baseVersions :+ "3.10.2-RC1"
+  if (javaVersion >= 17) baseVersions :+ "3.10.2-RC4"
   else baseVersions
 }
 
